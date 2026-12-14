@@ -1,9 +1,9 @@
 # 📊 TrendCatcher — Haftalık Rapor
-_2026-12-07T02:56+00:00_
+_2026-12-14T09:45+00:00_
 
 ## Özet
 - **Abone:** 48 (+0 bu hafta)
-- **Toplam view:** 47,885 (+38 bu hafta)
+- **Toplam view:** 47,908 (+23 bu hafta)
 - **Toplam video:** 170
 - **Son 7 gün:** 0 video, 0 izl, ort 0/video
 - **<50 izl video sayısı:** 0/0 (kalite_temizleyici aday)
